@@ -1,0 +1,6 @@
+{
+  "name": "VyaparFlow AI",
+  "description": "Agentic business operations platform for Indian wholesalers and distributors featuring Groq Cloud orchestration, Superlinked SIE retrieval, deterministic credit and inventory engines, and human-in-the-loop approvals.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
